@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🤖 Dasturlash uchun AI vositalari: Kelajak qo‘lingizda!</title>
+  <meta name="description" content="Dasturchilar uchun eng foydali AI vositalari: GitHub Copilot, ChatGPT, Tabnine, Replit AI va Amazon CodeWhisperer haqida sodda, qisqa va mazmunli blog post." />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Space+Grotesk:wght@700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --primary:#8B5CF6; --ink:#0f172a; }
+    .geist{font-family:"Geist",system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+    .epic{font-family:"Space Grotesk",system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+    .gradient-text{background:linear-gradient(135deg,#6366f1,#8b5cf6,#ec4899);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+    .glass{backdrop-filter:blur(10px);background:rgba(255,255,255,.7)}
+    .dark .glass{background:rgba(2,6,23,.5)}
+  </style>
+</head>
+<body class="geist bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100">
+  <!-- Header -->
+  <header class="relative isolate overflow-hidden">
+    <div class="absolute inset-0 -z-10 opacity-30 blur-3xl" aria-hidden="true">
+      <div class="h-64 w-64 md:h-96 md:w-96 bg-gradient-to-tr from-indigo-500 via-fuchsia-500 to-sky-400 rounded-full absolute -top-12 -left-10"></div>
+    </div>
+    <div class="max-w-5xl mx-auto px-4 py-16 text-center">
+      <div class="text-6xl md:text-7xl mb-4">🤖</div>
+      <h1 class="epic text-3xl md:text-5xl font-black leading-tight">
+        Dasturlash uchun <span class="gradient-text">AI vositalari</span>
+      </h1>
+      <p class="mt-4 text-lg md:text-xl text-slate-600 dark:text-slate-300">
+        Qisqa, lo‘nda va foydali: kod yozishni tezlatadigan, xatolarni kamaytiradigan va sizni kuchliroq dasturchiga aylantiradigan eng yaxshi yordamchilar.
+      </p>
+      <div class="mt-6 inline-flex items-center gap-3 text-sm text-slate-500 dark:text-slate-400">
+
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 pb-24">
+    <!-- Intro Card -->
+    <section class="glass rounded-2xl border border-slate-200/70 dark:border-slate-700 p-6 md:p-8 shadow-sm">
+      <p class="text-lg md:text-xl leading-relaxed">
+        AI — raqib emas, <span class="font-semibold">hamkor</span>. U kod yozadi, tushuntiradi, taklif beradi va <em>pair programmer</em> sifatida yoningizda ishlaydi. Quyida ish jarayonida ko‘p qo‘l keladigan beshta vosita bor. Har birining kuchli tomoni turlicha — o‘zingizga mosini tanlang.
+      </p>
+    </section>
+
+    <!-- Tools -->
+    <section class="mt-12 space-y-8">
+      <!-- Copilot -->
+      <article class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6 md:p-8 bg-white/80 dark:bg-slate-900/60">
+        <div class="flex items-start gap-4">
+          <div class="shrink-0 grid place-items-center w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-500 to-fuchsia-500 text-white font-bold">1</div>
+          <div class="grow">
+            <h2 class="text-2xl md:text-3xl font-bold mb-2"><span class="gradient-text">GitHub Copilot</span> — kod sherigingiz</h2>
+            <p class="text-slate-600 dark:text-slate-300 mb-4">OpenAI Codex asosida avtomatik takliflar beradi, funksiya va bloklarni oldindan yozib beradi, ayniqsa takroriy kodlarda vaqtni kuchli tejaydi.</p>
+            <ul class="grid md:grid-cols-3 gap-3 text-sm">
+              <li class="rounded-xl bg-slate-100 dark:bg-slate-800 p-3">🎯 <b>Smart prediction</b> — niyatni tez ilg‘aydi</li>
+              <li class="rounded-xl bg-slate-100 dark:bg-slate-800 p-3">🌐 <b>Ko‘p til</b> — Python, JS, Java va boshqalar</li>
+              <li class="rounded-xl bg-slate-100 dark:bg-slate-800 p-3">⚡ <b>Tezkor</b> — repetitiv kodni yopib yuboradi</li>
+            </ul>
+            <p class="mt-4 text-slate-500 text-sm">Qayerda porlaydi: CRUD, test yozish, boilerplate, IDE ichida yirik loyihalar.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- ChatGPT -->
+      <article class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6 md:p-8 bg-white/80 dark:bg-slate-900/60">
+        <div class="flex items-start gap-4">
+          <div class="shrink-0 grid place-items-center w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-500 to-cyan-500 text-white font-bold">2</div>
+          <div class="grow">
+            <h2 class="text-2xl md:text-3xl font-bold mb-2"><span class="gradient-text">ChatGPT (GPT‑4/5)</span> — AI ustoz</h2>
+            <p class="text-slate-600 dark:text-slate-300 mb-4">Masalani tahlil qiladi, kodni soddalashtiradi, algoritm va arxitekturani tushuntiradi, debuggingda yo‘l ko‘rsatadi.</p>
+            <ul class="grid md:grid-cols-3 gap-3 text-sm">
+              <li class="rounded-xl bg-slate-100 dark:bg-slate-800 p-3">📝 <b>Algorithm master</b> — murakkab narsani oddiy tushuntiradi</li>
+              <li class="rounded-xl bg-slate-100 dark:bg-slate-800 p-3">🔧 <b>Refactor</b> — kodni tartiblaydi, namingni yaxshilaydi</li>
+              <li class="rounded-xl bg-slate-100 dark:bg-slate-800 p-3">🐞 <b>Bug hunter</b> — xatoni topish scenariylari</li>
+            </ul>
+            <p class="mt-4 text-slate-500 text-sm">Qayerda porlaydi: tushuntirish, dizayn review, texnik qarorlar, prompt‑driven prototip.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Tabnine -->
+      <article class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6 md:p-8 bg-white/80 dark:bg-slate-900/60">
+        <div class="flex items-start gap-4">
+          <div class="shrink-0 grid place-items-center w-12 h-12 rounded-xl bg-gradient-to-br from-fuchsia-500 to-rose-500 text-white font-bold">3</div>
+          <div class="grow">
+            <h2 class="text-2xl md:text-3xl font-bold mb-2"><span class="gradient-text">Tabnine</span> — tezkor autocomplete</h2>
+            <p class="text-slate-600 dark:text-slate-300 mb-4">IDE ichida lokal yoki bulutli model bilan snippetlarni on‑the‑fly taklif qiladi. Maxfiylik rejimlari mavjud.</p>
+            <ul class="grid md:grid-cols-2 gap-3 text-sm">
+              <li class="rounded-xl bg-slate-100 dark:bg-slate-800 p-3">🏃‍♂️ Mashhur tillar va IDE’lar</li>
+              <li class="rounded-xl bg-slate-100 dark:bg-slate-800 p-3">🔒 Maxfiylikka e’tibor</li>
+              <li class="rounded-xl bg-slate-100 dark:bg-slate-800 p-3">👥 Jamoa uchun policy va model sozlamalari</li>
+              <li class="rounded-xl bg-slate-100 dark:bg-slate-800 p-3">⚡ Juda yengil va tez</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- Replit AI -->
+      <article class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6 md:p-8 bg-white/80 dark:bg-slate-900/60">
+        <div class="flex items-start gap-4">
+          <div class="shrink-0 grid place-items-center w-12 h-12 rounded-xl bg-gradient-to-br from-orange-500 to-red-500 text-white font-bold">4</div>
+          <div class="grow">
+            <h2 class="text-2xl md:text-3xl font-bold mb-2"><span class="gradient-text">Replit AI</span> — ham IDE, ham AI</h2>
+            <p class="text-slate-600 dark:text-slate-300 mb-4">Brauzerda ishlaydigan IDE. Ghostwriter yordamida kod yozish, test qilish va tushuntirishni bir joyda qiladi — hech narsa o‘rnatmasdan.</p>
+            <ul class="grid md:grid-cols-3 gap-3 text-sm">
+              <li class="rounded-xl bg-slate-100 dark:bg-slate-800 p-3">🖥️ Onlayn IDE</li>
+              <li class="rounded-xl bg-slate-100 dark:bg-slate-800 p-3">👶 Boshlovchilar uchun qulay</li>
+              <li class="rounded-xl bg-slate-100 dark:bg-slate-800 p-3">☁️ Bir klikda ishga tushirish</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- CodeWhisperer -->
+      <article class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6 md:p-8 bg-white/80 dark:bg-slate-900/60">
+        <div class="flex items-start gap-4">
+          <div class="shrink-0 grid place-items-center w-12 h-12 rounded-xl bg-gradient-to-br from-yellow-500 to-amber-600 text-white font-bold">5</div>
+          <div class="grow">
+            <h2 class="text-2xl md:text-3xl font-bold mb-2"><span class="gradient-text">Amazon CodeWhisperer</span> — AWS olamiga yo‘l</h2>
+            <p class="text-slate-600 dark:text-slate-300 mb-4">AWS ekotizimi uchun maxsus moslangan, infratuzilma va serverless kodlarda yordam beradi, xavfsizlik tekshiruvlarini taklif qiladi.</p>
+            <ul class="grid md:grid-cols-3 gap-3 text-sm">
+              <li class="rounded-xl bg-slate-100 dark:bg-slate-800 p-3">☁️ Cloud‑ready snippetlar</li>
+              <li class="rounded-xl bg-slate-100 dark:bg-slate-800 p-3">🔐 Security scanning</li>
+              <li class="rounded-xl bg-slate-100 dark:bg-slate-800 p-3">⚙️ AWS bilan chuqur integratsiya</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Quick compare -->
+    <section class="mt-12">
+      <h3 class="epic text-2xl md:text-3xl font-black mb-4">Qisqa taqqoslash 📊</h3>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm md:text-base border-collapse rounded-xl overflow-hidden">
+          <thead>
+            <tr class="bg-slate-100 dark:bg-slate-800 text-left">
+              <th class="p-3">Vosita</th>
+              <th class="p-3">Eng kuchli joyi</th>
+              <th class="p-3">Qachon ishlatish?</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
+            <tr>
+              <td class="p-3 font-medium">GitHub Copilot</td>
+              <td class="p-3">Tez autocomplete</td>
+              <td class="p-3">Boilerplate, testlar, repetitiv kod</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium">ChatGPT</td>
+              <td class="p-3">Tushuntirish va dizayn</td>
+              <td class="p-3">Algoritm, arxitektura, debugging</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium">Tabnine</td>
+              <td class="p-3">Maxfiylik + tezlik</td>
+              <td class="p-3">Korporativ siyosatlar, IDE ichida</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium">Replit AI</td>
+              <td class="p-3">Hammasi bir joyda</td>
+              <td class="p-3">Boshlanish, demo, onlayn kurslar</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium">CodeWhisperer</td>
+              <td class="p-3">AWS bilan moslik</td>
+              <td class="p-3">Serverless, IaC, AWS loyihalari</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Tips -->
+    <section class="mt-12 grid md:grid-cols-2 gap-6">
+      <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6 bg-white/80 dark:bg-slate-900/60">
+        <h3 class="epic text-xl md:text-2xl font-black mb-3">AI’dan to‘g‘ri foydalanish bo‘yicha 5 maslahat 💡</h3>
+        <ol class="list-decimal ml-6 space-y-2">
+          <li><b>Vazifani aniq yozing.</b> “Nimani, qachon, qaysi formatda” degan savollarga javob bering.</li>
+          <li><b>Kichikdan boshlang.</b> Katta muammoni bo‘laklarga bo‘ling.</li>
+          <li><b>Natijani tekshiring.</b> AI ham adashadi — test va review shart.</li>
+          <li><b>Kodni siz boshqaring.</b> AI yozgan kodni tushunmasdan qabul qilmang.</li>
+          <li><b>Maxfiylikka rioya qiling.</b> Sensitiv ma’lumotni kiritmang yoki enterprise rejimlardan foydalaning.</li>
+        </ol>
+      </div>
+      <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6 bg-white/80 dark:bg-slate-900/60">
+        <h3 class="epic text-xl md:text-2xl font-black mb-3">Tez start uchun prompt shablonlari ⚙️</h3>
+        <ul class="space-y-2 text-sm md:text-base">
+          <li class="p-3 rounded-xl bg-slate-100 dark:bg-slate-800"><b>Refaktor:</b> “Quyidagi Python funksiyani PEP8 bo‘yicha soddalashtir, typing qo‘sh, izoh bilan tushuntir: …”</li>
+          <li class="p-3 rounded-xl bg-slate-100 dark:bg-slate-800"><b>Debug:</b> “Mana stack trace. Muammoni taxmin qil va tekshirish bosqichlarini yoz: …”</li>
+          <li class="p-3 rounded-xl bg-slate-100 dark:bg-slate-800"><b>Test:</b> “Bu modul uchun pytest test-scenariy yoz, edge‑case’larni ham qo‘sh: …”</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Why AI -->
+    <section class="mt-12">
+      <h3 class="epic text-2xl md:text-3xl font-black mb-4">Nega AI muhim? 🚀</h3>
+      <div class="grid md:grid-cols-4 gap-4">
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-5 text-center bg-white/80 dark:bg-slate-900/60">
+          <div class="text-3xl mb-2">⏱️</div>
+          <div class="font-semibold">Tezlik</div>
+          <p class="text-sm text-slate-500">10x tezroq iteratsiya.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-5 text-center bg-white/80 dark:bg-slate-900/60">
+          <div class="text-3xl mb-2">🎯</div>
+          <div class="font-semibold">Aniqlik</div>
+          <p class="text-sm text-slate-500">Xatolar sezilarli kamayadi.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-5 text-center bg-white/80 dark:bg-slate-900/60">
+          <div class="text-3xl mb-2">📚</div>
+          <div class="font-semibold">O‘rganish</div>
+          <p class="text-sm text-slate-500">Yangi texnologiyalarni tezroq o‘zlashtirish.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-5 text-center bg-white/80 dark:bg-slate-900/60">
+          <div class="text-3xl mb-2">🤝</div>
+          <div class="font-semibold">Hamkor</div>
+          <p class="text-sm text-slate-500">24/7 yoningizda yordamchi.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="mt-12 text-center rounded-2xl border border-slate-200 dark:border-slate-700 p-8 bg-gradient-to-tr from-indigo-500/10 via-fuchsia-500/10 to-sky-500/10">
+      <h3 class="epic text-3xl font-black mb-4 gradient-text">Hozirning o‘zida sinab ko‘ring!</h3>
+      <p class="max-w-3xl mx-auto text-slate-600 dark:text-slate-300">Copilot bilan yozing, ChatGPT’dan so‘rang, Tabnine’ni yoqing — qaysi biri siz uchun <b>ajralmas sherik</b> bo‘lishini biling.</p>
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+        <a href="#" class="px-5 py-3 rounded-xl bg-indigo-600 text-white hover:bg-indigo-500">💻 GitHub Copilot</a>
+        <a href="#" class="px-5 py-3 rounded-xl bg-emerald-600 text-white hover:bg-emerald-500">🧠 ChatGPT</a>
+        <a href="#" class="px-5 py-3 rounded-xl bg-fuchsia-600 text-white hover:bg-fuchsia-500">⚡ Tabnine</a>
+      </div>
+    </section>
+
+    <!-- Share & Footer -->
+    <section class="mt-12">
+      <div class="rounded-2xl border border-slate-200 dark:border-slate-700 p-6 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-slate-600 dark:text-slate-300">Post foydali bo‘ldimi? Do‘stlaringiz bilan ulashing 👇</p>
+        <div class="flex gap-3">
+          <a href="#" class="px-4 py-2 rounded-full bg-sky-600 text-white hover:bg-sky-500">📱 Telegram’da ulashish</a>
+          <a href="#" class="px-4 py-2 rounded-full bg-slate-900 text-white hover:bg-slate-800">⭐ GitHub’da star bering</a>
+        </div>
+      </div>
+      <footer class="text-center mt-8 text-sm text-slate-500">
+        📝 <span class="font-semibold">Blog post</span> • Barcha huquqlar himoyalangan © 2025
+      </footer>
+    </section>
+  </main>
+
+  <script>
+    const t=document.getElementById('themeToggle');
+    const root=document.documentElement;
+    if(localStorage.getItem('theme')==='dark'){root.classList.add('dark')}
+    t?.addEventListener('click',()=>{
+      root.classList.toggle('dark');
+      localStorage.setItem('theme',root.classList.contains('dark')?'dark':'light');
+    });
+  </script>
+</body>
+</html>
